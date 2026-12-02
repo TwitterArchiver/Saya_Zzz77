@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112124476896755712"
+      ],
+      "media_source_tweet_id": [
+        "2112124505673941064"
+      ]
+    },
+    "author_id": "2032064554684026880",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112521943035642154",
+    "created_at": "2026-10-20T12:30:54.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:30:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112521943035642154"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1545822276456701955",
+          "start": 3,
+          "username": "FeenKonig11"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YGWBfWcXB1",
+          "end": 79,
+          "expanded_url": "https://x.com/FeenKonig11/status/2112124505673941064/video/1",
+          "media_key": "13_2112124476896755712",
+          "start": 56,
+          "url": "https://t.co/YGWBfWcXB1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112521943035642154",
+    "lang": "fa",
+    "media_metadata": [
+      {
+        "media_key": "13_2112124476896755712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112124505673941064",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FeenKonig11: حسِ باز کردن توییتر در مکان‌های عمومی: https://t.co/YGWBfWcXB1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6500,
+        "height": 448,
+        "media_key": "13_2112124476896755712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112124476896755712/img/VUcVFgTL9eNc2gtk.jpg",
+        "public_metrics": {
+          "view_count": 245404
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112124476896755712/vid/avc1/278x270/eIGPnPEUAzwfmlqM.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112124476896755712/vid/avc1/464x448/Cd0Qb-TPrqDE1HkG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112124476896755712/pl/72qg8hCJtWMOBsma.m3u8"
+          }
+        ],
+        "width": 464
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112124476896755712"
+          ],
+          "media_source_tweet_id": [
+            "2112124505673941064"
+          ]
+        },
+        "author_id": "2032064554684026880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112521943035642154",
+        "created_at": "2026-10-20T12:30:54.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112521943035642154"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1545822276456701955",
+              "start": 3,
+              "username": "FeenKonig11"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YGWBfWcXB1",
+              "end": 79,
+              "expanded_url": "https://x.com/FeenKonig11/status/2112124505673941064/video/1",
+              "media_key": "13_2112124476896755712",
+              "start": 56,
+              "url": "https://t.co/YGWBfWcXB1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112521943035642154",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2112124476896755712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112124505673941064",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FeenKonig11: حسِ باز کردن توییتر در مکان‌های عمومی: https://t.co/YGWBfWcXB1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112124476896755712"
+          ]
+        },
+        "author_id": "1545822276456701955",
+        "conversation_id": "2112124505673941064",
+        "created_at": "2026-10-19T10:11:38.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:11:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112124505673941064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YGWBfWcXB1",
+              "end": 62,
+              "expanded_url": "https://x.com/FeenKonig11/status/2112124505673941064/video/1",
+              "media_key": "13_2112124476896755712",
+              "start": 39,
+              "url": "https://t.co/YGWBfWcXB1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112124505673941064",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2112124476896755712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2339,
+          "impression_count": 495127,
+          "like_count": 67652,
+          "quote_count": 153,
+          "reply_count": 96,
+          "retweet_count": 12164
+        },
+        "reply_settings": "everyone",
+        "text": "حسِ باز کردن توییتر در مکان‌های عمومی: https://t.co/YGWBfWcXB1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T12:02:08.000Z",
+        "description": "請叫我紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪請私信 我置頂被下了qwq",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 27,
+                "start": 21,
+                "tag": "shtwt"
+              },
+              {
+                "end": 35,
+                "start": 28,
+                "tag": "costwt"
+              }
+            ]
+          }
+        },
+        "id": "2032064554684026880",
+        "is_identity_verified": false,
+        "location": "🔪💊🩸",
+        "most_recent_tweet_id": "2112521943035642154",
+        "name": "紗Saya",
+        "pinned_tweet_id": "2091104886553559041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032064554684026880/1777985768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032065434527416322/MVu58gG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 118,
+          "like_count": 699,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 344
+        },
+        "url": "",
+        "username": "Saya_Zzz77",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T17:29:19.000Z",
+        "description": "اندکی شاعر📚🚬خیلی بی‌ادب و بی‌اعصاب🚬🎲☄️⌛️\n🎲⚖️عزیز مصر به رغم برادران غیور؛ ز قعر چاه برآمد به اوج ماه رسید⚖️🎲\n\nعرزشی⛔️مجاهد⛔️چپول⛔️سیمکارت🦴⛔️دایرکت⛔️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "Twitter.com/search?q=from:…",
+                "end": 23,
+                "expanded_url": "https://Twitter.com/search?q=from:@FeenKonig11/exclude:replies",
+                "start": 0,
+                "url": "https://t.co/WDg334ZL6o"
+              }
+            ]
+          }
+        },
+        "id": "1545822276456701955",
+        "is_identity_verified": false,
+        "location": "همین خراب شده🎲",
+        "most_recent_tweet_id": "2112521734888788021",
+        "name": "خانه شماره 10🎲",
+        "pinned_tweet_id": "1820526705205002665",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545822276456701955/1746816736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104239421486698496/4lBh0hER_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16687,
+          "following_count": 535,
+          "like_count": 83767,
+          "listed_count": 0,
+          "media_count": 7450,
+          "tweet_count": 76715
+        },
+        "url": "https://t.co/WDg334ZL6o",
+        "username": "FeenKonig11",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032064554684026880",
+    "conversation_id": "2124562766002573584",
+    "created_at": "2026-11-22T17:56:50.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T18:56:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124562766002573584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2030651331359502336",
+          "start": 3,
+          "username": "t00422700"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124562766002573584",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8060
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124375610474848360",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @t00422700: Watashi wa suicidal"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032064554684026880",
+        "conversation_id": "2124562766002573584",
+        "created_at": "2026-11-22T17:56:50.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:56:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124562766002573584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2030651331359502336",
+              "start": 3,
+              "username": "t00422700"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124562766002573584",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8060
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124375610474848360",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @t00422700: Watashi wa suicidal"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030651331359502336",
+        "conversation_id": "2124375610474848360",
+        "created_at": "2026-11-22T05:33:09.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:33:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124375610474848360"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124375610474848360",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1253,
+          "impression_count": 395331,
+          "like_count": 39183,
+          "quote_count": 124,
+          "reply_count": 64,
+          "retweet_count": 8060
+        },
+        "reply_settings": "everyone",
+        "text": "Watashi wa suicidal"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T12:02:08.000Z",
+        "description": "=紗紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪请私信我呀",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 20,
+                "tag": "shtwt"
+              },
+              {
+                "end": 34,
+                "start": 27,
+                "tag": "costwt"
+              }
+            ]
+          }
+        },
+        "id": "2032064554684026880",
+        "is_identity_verified": false,
+        "location": "🔪💊🩸",
+        "most_recent_tweet_id": "2124562766002573584",
+        "name": "紗Saya",
+        "pinned_tweet_id": "2120211929553948829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032064554684026880/1777985768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032065434527416322/MVu58gG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 115,
+          "like_count": 724,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 371
+        },
+        "url": "",
+        "username": "Saya_Zzz77",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-08T14:26:49.000Z",
+        "description": "22\nShe / her\n( DMs open for FEMALE MUTUALS ONLY) \nbooks • politics • manga • movies • anime \n༄˖°.☕️.ೃ࿔📚*:･",
+        "id": "2030651331359502336",
+        "is_identity_verified": false,
+        "location": "🌎",
+        "most_recent_tweet_id": "2124515853723209761",
+        "name": "𝓣𝓪𝓮*:･",
+        "pinned_tweet_id": "2087920822497443970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030651331359502336/1775075613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118722709161136128/cZPRtq2g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 403,
+          "like_count": 36438,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 2162
+        },
+        "url": "",
+        "username": "t00422700",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

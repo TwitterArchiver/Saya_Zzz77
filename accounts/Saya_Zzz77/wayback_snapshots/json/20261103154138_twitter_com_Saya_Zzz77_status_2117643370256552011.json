@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117643341194203136"
+      ]
+    },
+    "author_id": "2032064554684026880",
+    "conversation_id": "2117643370256552011",
+    "created_at": "2026-11-03T15:41:38.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:41:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117643370256552011"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9u2CybA5ka",
+          "end": 27,
+          "expanded_url": "https://x.com/Saya_Zzz77/status/2117643370256552011/video/1",
+          "media_key": "13_2117643341194203136",
+          "start": 4,
+          "url": "https://t.co/9u2CybA5ka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117643370256552011",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2117643341194203136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Kms https://t.co/9u2CybA5ka"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10231,
+        "height": 1280,
+        "media_key": "13_2117643341194203136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117643341194203136/img/gxj3dsp00qLkZChX.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643341194203136/vid/avc1/320x568/hn5oaqdYXWT3C-ap.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643341194203136/vid/avc1/480x852/5Z3uwN4lCK-95xkX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643341194203136/vid/avc1/720x1280/QyDKdPWKV4Hfm0iI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117643341194203136/pl/P0T7t_QiQObHYC6b.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117643341194203136"
+          ]
+        },
+        "author_id": "2032064554684026880",
+        "conversation_id": "2117643370256552011",
+        "created_at": "2026-11-03T15:41:38.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:41:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117643370256552011"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9u2CybA5ka",
+              "end": 27,
+              "expanded_url": "https://x.com/Saya_Zzz77/status/2117643370256552011/video/1",
+              "media_key": "13_2117643341194203136",
+              "start": 4,
+              "url": "https://t.co/9u2CybA5ka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117643370256552011",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2117643341194203136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Kms https://t.co/9u2CybA5ka"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T12:02:08.000Z",
+        "description": "請叫我紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪請私信 我置頂被下了qwq",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 27,
+                "start": 21,
+                "tag": "shtwt"
+              },
+              {
+                "end": 35,
+                "start": 28,
+                "tag": "costwt"
+              }
+            ]
+          }
+        },
+        "id": "2032064554684026880",
+        "is_identity_verified": false,
+        "location": "🔪💊🩸",
+        "most_recent_tweet_id": "2117643370256552011",
+        "name": "紗Saya",
+        "pinned_tweet_id": "2091104886553559041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032064554684026880/1777985768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032065434527416322/MVu58gG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 114,
+          "like_count": 700,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "Saya_Zzz77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

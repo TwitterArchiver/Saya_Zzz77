@@ -1,0 +1,430 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120785472423444480",
+        "3_2120785476257005568",
+        "3_2120785480199639040",
+        "3_2120785484159012864"
+      ],
+      "media_source_tweet_id": [
+        "2120785488156262426",
+        "2120785488156262426",
+        "2120785488156262426",
+        "2120785488156262426"
+      ]
+    },
+    "author_id": "2032064554684026880",
+    "conversation_id": "2120956951383375884",
+    "created_at": "2026-11-12T19:08:37.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T20:08:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120956951383375884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2120488219347419136",
+          "start": 3,
+          "username": "DICELOOOOOOOVE"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/j0bbKJD4me",
+          "end": 43,
+          "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+          "media_key": "3_2120785472423444480",
+          "start": 20,
+          "url": "https://t.co/j0bbKJD4me"
+        },
+        {
+          "display_url": "pic.x.com/j0bbKJD4me",
+          "end": 43,
+          "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+          "media_key": "3_2120785476257005568",
+          "start": 20,
+          "url": "https://t.co/j0bbKJD4me"
+        },
+        {
+          "display_url": "pic.x.com/j0bbKJD4me",
+          "end": 43,
+          "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+          "media_key": "3_2120785480199639040",
+          "start": 20,
+          "url": "https://t.co/j0bbKJD4me"
+        },
+        {
+          "display_url": "pic.x.com/j0bbKJD4me",
+          "end": 43,
+          "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+          "media_key": "3_2120785484159012864",
+          "start": 20,
+          "url": "https://t.co/j0bbKJD4me"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120956951383375884",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2120785472423444480"
+      },
+      {
+        "media_key": "3_2120785476257005568"
+      },
+      {
+        "media_key": "3_2120785480199639040"
+      },
+      {
+        "media_key": "3_2120785484159012864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38172
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120785488156262426",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DICELOOOOOOOVE: https://t.co/j0bbKJD4me"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120785472423444480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6LJpibwAASyj7.jpg",
+        "width": 43
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120785476257005568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6LJ30bQAAt9Hg.jpg",
+        "width": 43
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120785480199639040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6LKGgbEAAUEGp.jpg",
+        "width": 43
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120785484159012864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6LKVQaUAAfdhJ.jpg",
+        "width": 43
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120785472423444480",
+            "3_2120785476257005568",
+            "3_2120785480199639040",
+            "3_2120785484159012864"
+          ],
+          "media_source_tweet_id": [
+            "2120785488156262426",
+            "2120785488156262426",
+            "2120785488156262426",
+            "2120785488156262426"
+          ]
+        },
+        "author_id": "2032064554684026880",
+        "conversation_id": "2120956951383375884",
+        "created_at": "2026-11-12T19:08:37.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:08:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120956951383375884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2120488219347419136",
+              "start": 3,
+              "username": "DICELOOOOOOOVE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 43,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785472423444480",
+              "start": 20,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 43,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785476257005568",
+              "start": 20,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 43,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785480199639040",
+              "start": 20,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 43,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785484159012864",
+              "start": 20,
+              "url": "https://t.co/j0bbKJD4me"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120956951383375884",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120785472423444480"
+          },
+          {
+            "media_key": "3_2120785476257005568"
+          },
+          {
+            "media_key": "3_2120785480199639040"
+          },
+          {
+            "media_key": "3_2120785484159012864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38172
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120785488156262426",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DICELOOOOOOOVE: https://t.co/j0bbKJD4me"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120785472423444480",
+            "3_2120785476257005568",
+            "3_2120785480199639040",
+            "3_2120785484159012864"
+          ]
+        },
+        "author_id": "2120488219347419136",
+        "conversation_id": "2120785488156262426",
+        "created_at": "2026-11-12T07:47:17.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:47:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120785488156262426"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 23,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785472423444480",
+              "start": 0,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 23,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785476257005568",
+              "start": 0,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 23,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785480199639040",
+              "start": 0,
+              "url": "https://t.co/j0bbKJD4me"
+            },
+            {
+              "display_url": "pic.x.com/j0bbKJD4me",
+              "end": 23,
+              "expanded_url": "https://x.com/DICELOOOOOOOVE/status/2120785488156262426/photo/1",
+              "media_key": "3_2120785484159012864",
+              "start": 0,
+              "url": "https://t.co/j0bbKJD4me"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120785488156262426",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120785472423444480"
+          },
+          {
+            "media_key": "3_2120785476257005568"
+          },
+          {
+            "media_key": "3_2120785480199639040"
+          },
+          {
+            "media_key": "3_2120785484159012864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14233,
+          "impression_count": 4105816,
+          "like_count": 216458,
+          "quote_count": 1780,
+          "reply_count": 793,
+          "retweet_count": 38172
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/j0bbKJD4me"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T12:02:08.000Z",
+        "description": "=紗紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪请私信我呀",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 20,
+                "tag": "shtwt"
+              },
+              {
+                "end": 34,
+                "start": 27,
+                "tag": "costwt"
+              }
+            ]
+          }
+        },
+        "id": "2032064554684026880",
+        "is_identity_verified": false,
+        "location": "🔪💊🩸",
+        "most_recent_tweet_id": "2120956951383375884",
+        "name": "紗Saya",
+        "pinned_tweet_id": "2120211929553948829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032064554684026880/1777985768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032065434527416322/MVu58gG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 118,
+          "like_count": 705,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 354
+        },
+        "url": "",
+        "username": "Saya_Zzz77",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T12:09:32.000Z",
+        "description": "",
+        "id": "2120488219347419136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120870134416097592",
+        "name": "にゃあああああああ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120488219347419136/1794488346",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120864619761901568/J1o-oTqN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 9,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "DICELOOOOOOOVE",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

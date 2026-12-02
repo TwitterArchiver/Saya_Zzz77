@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117643490859552768"
+      ]
+    },
+    "author_id": "2032064554684026880",
+    "conversation_id": "2117643519871631414",
+    "created_at": "2026-11-03T15:42:13.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:42:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117643519871631414"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 15,
+          "start": 6,
+          "tag": "jiraikei"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/id3d99dXrO",
+          "end": 39,
+          "expanded_url": "https://x.com/Saya_Zzz77/status/2117643519871631414/video/1",
+          "media_key": "13_2117643490859552768",
+          "start": 16,
+          "url": "https://t.co/id3d99dXrO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117643519871631414",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2117643490859552768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "k/m/s #jiraikei https://t.co/id3d99dXrO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10231,
+        "height": 1280,
+        "media_key": "13_2117643490859552768",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117643490859552768/img/Si10_Wb5ADPy3bxi.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643490859552768/vid/avc1/320x568/5tIBGUf-Lb3XnACu.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643490859552768/vid/avc1/480x852/6YHVLbXBKNFCDZhp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117643490859552768/vid/avc1/720x1280/nJJYoRXRND6dLlCC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117643490859552768/pl/M9ejLX_dZt8s4M0z.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117643490859552768"
+          ]
+        },
+        "author_id": "2032064554684026880",
+        "conversation_id": "2117643519871631414",
+        "created_at": "2026-11-03T15:42:13.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:42:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117643519871631414"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 6,
+              "tag": "jiraikei"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/id3d99dXrO",
+              "end": 39,
+              "expanded_url": "https://x.com/Saya_Zzz77/status/2117643519871631414/video/1",
+              "media_key": "13_2117643490859552768",
+              "start": 16,
+              "url": "https://t.co/id3d99dXrO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117643519871631414",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2117643490859552768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "k/m/s #jiraikei https://t.co/id3d99dXrO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T12:02:08.000Z",
+        "description": "請叫我紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪請私信 我置頂被下了qwq",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 27,
+                "start": 21,
+                "tag": "shtwt"
+              },
+              {
+                "end": 35,
+                "start": 28,
+                "tag": "costwt"
+              }
+            ]
+          }
+        },
+        "id": "2032064554684026880",
+        "is_identity_verified": false,
+        "location": "🔪💊🩸",
+        "most_recent_tweet_id": "2117643519871631414",
+        "name": "紗Saya",
+        "pinned_tweet_id": "2091104886553559041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032064554684026880/1777985768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032065434527416322/MVu58gG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 114,
+          "like_count": 700,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "Saya_Zzz77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
