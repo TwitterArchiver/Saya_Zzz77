@@ -1,7 +1,7 @@
 {
   "name": "紗Saya",
   "username": "@Saya_Zzz77",
-  "bio": "請叫我紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪請私信 我置頂被下了qwq",
+  "bio": "=紗紗｜愛與痛 糾纏不休\ncn/en🉑 #shtwt #costwt\n入🚪请私信我呀",
   "location": "🔪💊🩸",
   "link": "",
   "avatar": "avatar/avatar.jpg",
@@ -10,13 +10,13 @@
   "bio_entities": {
     "hashtags": [
       {
-        "end": 27,
-        "start": 21,
+        "end": 26,
+        "start": 20,
         "tag": "shtwt"
       },
       {
-        "end": 35,
-        "start": 28,
+        "end": 34,
+        "start": 27,
         "tag": "costwt"
       }
     ]
